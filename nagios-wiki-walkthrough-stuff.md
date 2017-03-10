@@ -1,3 +1,4 @@
 ## Welcome to the nagios wiki!
 ``` sudo apt-get update ```
-``` sudo apt-get -y install build-essential ```
+<br/>
+``` sudo apt-get install wget build-essential apache2 php5 php5-gd libgd-dev unzip ```
